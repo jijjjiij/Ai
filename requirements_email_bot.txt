@@ -1,0 +1,13 @@
+# Email Bot Requirements
+# Python 3.9+
+
+# Telegram Bot Framework
+aiogram==3.4.1
+
+# Email support (built-in, but listing for clarity)
+# email (standard library)
+# smtplib (standard library)
+# ssl (standard library)
+
+# Optional: Environment variables management
+python-dotenv==1.0.0
